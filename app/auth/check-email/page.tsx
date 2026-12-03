@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function CheckEmailPage() { return <main className="auth-shell"><section className="auth-card"><span className="eyebrow">یک قدم مانده</span><h1>ایمیلت را بررسی کن</h1><p className="muted">اگر تأیید ایمیل در Supabase فعال باشد، لینک ورود برایت ارسال شده است. پوشهٔ هرزنامه را هم بررسی کن.</p><Link className="button primary full button-link" href="/auth/login">بازگشت به ورود</Link></section></main>; }
