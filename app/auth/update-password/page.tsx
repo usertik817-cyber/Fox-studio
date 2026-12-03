@@ -1,0 +1,2 @@
+import {updatePassword} from "../actions";
+export default async function UpdatePassword({searchParams}:{searchParams:Promise<{error?:string}>}){const {error}=await searchParams;return <main className="auth-shell"><section className="auth-card"><span className="eyebrow">بازیابی حساب</span><h1>رمز جدید</h1>{error&&<p className="notice error">{error}</p>}<form action={updatePassword} className="form-stack"><label>رمز جدید<input name="password" type="password" required minLength={8}/></label><button className="button primary full">ذخیره رمز جدید</button></form></section></main>}

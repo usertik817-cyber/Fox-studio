@@ -1,0 +1,1 @@
+export default function CheckEmail(){return <main className="auth-shell"><section className="auth-card"><span className="eyebrow">یک قدم مانده</span><h1>ایمیلت را بررسی کن</h1><p className="muted">اگر تأیید ایمیل فعال باشد، لینک ورود برایت ارسال شده است.</p><a className="button primary full button-link" href="/auth/login">بازگشت به ورود</a></section></main>}
